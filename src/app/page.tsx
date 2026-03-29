@@ -72,7 +72,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/empty-wood-chair_1339-6716.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/empty-wood-chair_1339-6716.jpg?_wi=1"
       imageAlt="Інтер'єр Nova Café"
       mediaAnimation="blur-reveal"
     />
@@ -83,7 +83,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Мистецтво затишку"
       description="Nova — це не просто кафе, це простір для ваших особливих моментів. Ми віримо, що найважливіші речі в житті — це приємні розмови, якісний сервіс та смак, який надихає. Наша мета — створити атмосферу, в яку хочеться повертатися знову і знову, щоб відпочити від буденності та насолодитися естетикою кожної подачі."
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-image-male-preparing-coffee-coffee-machine_613910-7420.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-image-male-preparing-coffee-coffee-machine_613910-7420.jpg?_wi=1"
     />
   </div>
 
@@ -99,21 +99,21 @@ export default function LandingPage() {
           name: "Сніданки",
           price: "Від 120 грн",
           variant: "Авторські рецепти",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-breakfast_23-2147788568.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-breakfast_23-2147788568.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Десерти",
           price: "Від 85 грн",
           variant: "Власна кондитерська",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-cup-coffee-with-donut_23-2148468173.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-cup-coffee-with-donut_23-2148468173.jpg?_wi=1",
         },
         {
           id: "p3",
           name: "Напої",
           price: "Від 45 грн",
           variant: "Класика та авторське",
-          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-fresh-coffee-cup_53876-95367.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-fresh-coffee-cup_53876-95367.jpg?_wi=1",
         },
       ]}
       title="Наше меню"
@@ -165,7 +165,7 @@ export default function LandingPage() {
           handle: "Busk",
           testimonial: "Дуже затишне кафе… обслуговування на вищому рівні. Ідеальне місце для зустрічей.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-wood-chair_1339-6716.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-wood-chair_1339-6716.jpg?_wi=2",
           imageAlt: "cozy cafe interior warm lighting",
         },
         {
@@ -174,7 +174,7 @@ export default function LandingPage() {
           handle: "Busk",
           testimonial: "Інстаграмний дизайн і подача страв! Все виглядає так красиво, що не хочеться їсти.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-male-preparing-coffee-coffee-machine_613910-7420.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-image-male-preparing-coffee-coffee-machine_613910-7420.jpg?_wi=2",
           imageAlt: "barista preparing coffee cafe mood",
         },
         {
@@ -183,7 +183,7 @@ export default function LandingPage() {
           handle: "Busk",
           testimonial: "Смачно і затишно. Буду повертатися сюди ще багато разів.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-breakfast_23-2147788568.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-breakfast_23-2147788568.jpg?_wi=2",
           imageAlt: "gourmet breakfast plating aesthetic",
         },
         {
@@ -192,7 +192,7 @@ export default function LandingPage() {
           handle: "Busk",
           testimonial: "Найкраща кава у Буську, дуже приємний персонал і музика.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-cup-coffee-with-donut_23-2148468173.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-cup-coffee-with-donut_23-2148468173.jpg?_wi=2",
           imageAlt: "premium dessert plating on plate",
         },
         {
@@ -201,7 +201,7 @@ export default function LandingPage() {
           handle: "Busk",
           testimonial: "Приємне місце, де можна посидіти з ноутбуком або просто насолодитися кавою.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-fresh-coffee-cup_53876-95367.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-fresh-coffee-cup_53876-95367.jpg?_wi=2",
           imageAlt: "fresh coffee drink aesthetic serving",
         },
       ]}
